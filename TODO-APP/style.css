@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #271851;
+  --primary-light: #9775fa;
+  --dark: #212529;
+  --light: #f8f9fa;
+  --gray: #868e96;
+  --danger: #fa5252;
+  --success: #40c057;
+  --border: #e9ecef;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: linear-gradient(to right, rgb(174,64,82), rgb(184,138,145));
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 20px;
+}
+
+.todo-input {
+  padding: 20px;
+  display: flex;
+  gap: 10px;
+  background: var(--light);
+  border-bottom: 1px solid var(--border);
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 12px;
+}
+
+.todo-input button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  width: 40px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter {
+  cursor: pointer;
+  color: var(--gray);
+}
+
+.filter.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.checkbox-container {
+  margin-right: 15px;
+}
+
+.todo-checkbox {
+  display: none;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--border);
+  display: inline-block;
+  cursor: pointer;
+}
+
+.todo-checkbox:checked + .checkmark {
+  background: var(--success);
+}
+
+.todo-item.completed .todo-item-text {
+  text-decoration: line-through;
+  color: var(--gray);
+}
+
+.delete-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--danger);
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: var(--light);
+}

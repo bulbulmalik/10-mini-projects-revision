@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+     crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+</head>
+<body>
+    <div class="container">
+     <h1>Password Generator</h1>
+
+     <div class="password-container">
+        <input type="text" readonly id="password">
+        <i class="far fa-copy" id="copy-btn" title="Copy To Clipboard"></i>
+     </div>
+
+     <!--options-->
+     <div class="options">
+     <!--password length-->
+     <div class="option">
+        <label for="length">Password Length</label>
+        <div class="range-container">
+            <input type="range" id="length" min="6" max="24" value="12">
+            <span id="length-value"></span>
+        </div>
+     </div>
+     <!--include Uppercase-->
+     <div class="option">
+        <label for="uppercase">Include Uppercase</label>
+        <input type="checkbox" id="uppercase" checked />
+     </div>
+
+      <!--include Lowercase-->
+     <div class="option">
+        <label for="lowercase">Include lowercase</label>
+        <input type="checkbox" id="lowercase" checked />
+     </div>
+
+      <!--include Numbers-->
+     <div class="option">
+        <label for="numbers">Include Numbers</label>
+        <input type="checkbox" id="numbers" checked />
+     </div>
+
+      <!--include Symbols-->
+     <div class="option">
+        <label for="symbols">Include Symbols</label>
+        <input type="checkbox" id="symbols" checked />
+     </div>
+
+
+     </div>
+    
+
+
+    <button id="generate-btn">
+        <i class="fas fa-key"></i>
+        Generate Password
+    </button>
+
+    <div class="strength-container">
+        <p>Password Strength: <span id="strength-label">Medium</span></p>
+     <div class="strength-meter">
+        <div class="strength-bar"> 
+            
+        </div>
+    </div>
+
+</div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>

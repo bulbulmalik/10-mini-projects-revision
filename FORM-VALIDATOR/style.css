@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background:linear-gradient(to right,rgb(1, 37, 1),rgb(103, 128, 103)) ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container{
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    overflow: hidden;
+}
+
+h1{
+    text-align: center;
+    color: rgb(99, 94, 6);
+    margin-bottom: 1.2rem;
+}
+
+.form-group{
+    margin-bottom: 20px;
+    position: relative;
+}
+
+label{
+    display:block;
+    margin-bottom: 5px;
+    color:#555 ;
+    font-weight:bold;
+}
+
+input{
+    border:2px solid #f0f0f0 ;
+    border-radius: 4px;
+    padding:10px ;
+    width: 100%;
+    display: block;
+    transition: border-color 0.3s ease;
+}
+
+input:focus{
+    border-color: #777 ;
+    outline: none;
+}
+
+small{
+    visibility: hidden;
+    position: absolute;
+    bottom: -18px;
+    left: 0;
+    font-size:12px ;
+    color: red;
+}
+
+button{
+    cursor: pointer;
+    background:linear-gradient(to right,rgb(13, 31, 13),rgb(57, 96, 57)) ;
+    border:none;
+    color:white;
+    display:block;
+    font-size:1rem;
+    margin-top:20px;
+    padding:10px ;
+    align-content: center;
+    justify-content: center;
+    border-radius: 4px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: rgb(138, 224, 138);
+}
+
+.form-group.error input{
+    border-color: red;
+}
+
+.form-group.success input{
+    border-color: green;
+}
+
+.form-group.error small{
+    visibility: visible;
+    color: red;
+}

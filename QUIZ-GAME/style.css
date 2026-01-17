@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f5efe6;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:sans-serif;
+    padding:1rem;
+}
+
+.container{
+    background:#fff;
+    width:100%;
+    max-width:600px;
+    border-radius:1rem;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+.screen{
+    display:none;
+    padding:2rem;
+    text-align:center;
+}
+
+.screen.active{
+    display:block;
+}
+
+#start-screen h1,
+#result-screen h1{
+    color:#e86a33;
+    margin-bottom:20px;
+}
+
+#start-screen p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+.quiz-header{
+    margin-bottom:2rem;
+}
+
+#question-text{
+    font-size:1.5rem;
+    margin-bottom:1rem;
+    color:#333;
+}
+
+.quiz-info{
+    display:flex;
+    justify-content:space-between;
+    color:#666;
+}
+
+.answers-container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.answer-btn{
+    background:#785321;
+    border:2px solid #eadbc8;
+    border-radius:10px;
+    padding:1rem;
+    cursor:pointer;
+    text-align:left;
+    transition:0.3s;
+}
+
+.answer-btn:hover{
+    background:#eadbc8;
+}
+
+.answer-btn.correct{
+    background:#e6fff0;
+    border-color:#a3f0c4;
+    color:#28a745;
+}
+
+.answer-btn.incorrect{
+    background:#fff0f0;
+    border-color:#ffbdbd;
+    color:#dc3545;
+}
+
+.progress-bar{
+    height:10px;
+    background:#f8f0e5;
+    border-radius:5px;
+    overflow:hidden;
+}
+
+.progress{
+    height:100%;
+    width:0%;
+    background:#e86a33;
+    transition:width 0.3s;
+}
+
+.result-info{
+    background:#f8f0e5;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+#result-message{
+    font-size:1.4rem;
+    color:#e86a33;
+    font-weight:600;
+}
+
+button{
+    background:#e86a33;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    padding:15px 30px;
+    font-size:1.1rem;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d45b28;
+}
+
+@media(max-width:500px){
+    .screen{ padding:1rem; }
+    #question-text{ font-size:1.3rem; }
+}

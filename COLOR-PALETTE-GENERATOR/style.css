@@ -1,0 +1,139 @@
+/* Basic Reset */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+body{
+    background:linear-gradient(to bottom, #0f4089,#89c8f2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container{
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 100%;
+    max-width: 900px;
+    max-height: 900px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:1.5 rem;
+    color:#333;
+    position:relative;
+    padding-bottom: 0.5cm;
+}
+
+h1::after{
+    content: "";
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:50%;
+    height:3px;
+    background-color: #667eea;
+    border-radius:2px;
+    
+}
+
+#generate-btn{
+    background:linear-gradient(to right, #241a48,#c769e4);
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 2rem;
+    font-weight:500;
+    align-items: left;
+    margin-top: 2rem;
+}
+
+#generate-btn:hover{
+        transform:translateY(-2px);
+        box-shadow:0 6px 10px rgba(102,126,234,0.3);
+        background:linear-gradient(to right, #17113e,#a732d2);
+    }
+
+
+#generate_btn:active{
+    transform:translateY(0);
+    box-shadow:none;
+}
+
+.palette-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+.color-box{
+    width: 140px;
+    flex-direction: row;
+    flex:0 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease;
+    overflow: hidden;
+}
+
+.color-box:hover{
+    transform: translateY(-5px);
+}
+
+.color{
+    height:120px;
+    flex-shrink: 0;
+    cursor:pointer;
+}
+
+.color-info{
+    background-color: #fff;
+    padding: 0.7 rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.hex-value{
+    font-weight: 500;
+    color: #333;
+    letter-spacing: 1px;
+}
+
+.copy-btn{
+    cursor: pointer;
+    color: #64748b;
+    transition: color 0.3s ease;
+}
+
+.copy-btn:hover{
+    color: #667eea;
+}
+
+@media(max-width:768px){
+    .palette-container{
+        grid-template-columns: repeat(auto-fit,minmax(100px,1fr));
+    }
+}

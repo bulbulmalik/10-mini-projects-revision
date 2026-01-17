@@ -1,0 +1,248 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+:root{
+    --primary-color:rgb(4, 75, 4);
+    --primary-dark:rgb(1, 30, 1);
+    --primary-light:rgb(129, 166, 129);
+    --bg-dark:#1a1a1a;
+    --text-light:rgb(227, 245, 227);
+    --text-gray:rgb(120, 120, 120);
+    --card-bg:#252525;
+    --card-hover:#2e2e2e;
+    --border-radius:12px;
+    --shadow-sm:0 4px 6px rgba(0,0,0,0.1);
+    --shadow-md:0 10px 15px rgba(0,0,0,0.2);
+    --shadow-lg:0 20px 30px rgba(0,0,0,0.3);
+}
+
+body{
+    background:var(--bg-dark);
+    color:var(--text-light);
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+header h1{
+    font-size:2.5rem;
+    color:var(--primary-light);
+    margin-bottom:10px;
+}
+
+header p{
+    color:var(--text-gray);
+    font-size:1.1rem;
+}
+
+/* PRICING GRID */
+.pricing-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-bottom:60px;
+}
+
+/* CARD */
+.card{
+    background:var(--card-bg);
+    border-radius:var(--border-radius);
+    box-shadow:var(--shadow-sm);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* SLIDE + LIFT EFFECT */
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:var(--shadow-lg);
+    background:var(--card-hover);
+}
+
+/* POPULAR CARD */
+.card.popular{
+    border:2px solid var(--primary-light);
+    position:relative;
+    transform:scale(1.05);
+}
+
+.popular-badge{
+    position:absolute;
+    top:15px;
+    right:-35px;
+    background:var(--primary-light);
+    color:#000;
+    padding:6px 40px;
+    font-size:0.85rem;
+    transform:rotate(45deg);
+    font-weight:600;
+}
+
+/* CARD HEADER */
+.card-header{
+    padding:30px 25px;
+    text-align:center;
+}
+
+.plan-icon{
+    font-size:2.2rem;
+    color:var(--primary-light);
+    margin-bottom:15px;
+}
+
+.card-header h3{
+    font-size:1.6rem;
+    margin-bottom:10px;
+}
+
+.price{
+    margin:15px 0;
+}
+
+.currency{
+    font-size:1.2rem;
+    vertical-align:top;
+}
+
+.amount{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.period{
+    color:var(--text-gray);
+}
+
+.description{
+    color:var(--text-gray);
+    font-size:0.95rem;
+}
+
+/* CARD BODY */
+.card-body{
+    padding:0 30px 30px;
+}
+
+.features{
+    list-style:none;
+}
+
+.features li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:12px;
+    font-size:0.95rem;
+}
+
+.features li i{
+    color:var(--primary-light);
+}
+
+.features li.disabled{
+    color:var(--text-gray);
+    opacity:0.6;
+}
+
+.features li.disabled i{
+    color:#aa4444;
+}
+
+/* CARD FOOTER */
+.card-footer{
+    margin-top:auto;
+    padding:25px;
+    text-align:center;
+}
+
+.btn{
+    width:100%;
+    padding:14px;
+    border-radius:8px;
+    border:none;
+    background:var(--primary-light);
+    color:#000;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.btn:hover{
+    background:var(--primary-color);
+    color:#fff;
+    transform:translateY(-2px);
+}
+
+.btn-accent{
+    background:linear-gradient(135deg,var(--primary-light),var(--primary-color));
+}
+
+/* TESTIMONIAL */
+.testimonial{
+    background:var(--card-bg);
+    border-radius:var(--border-radius);
+    padding:40px;
+    max-width:800px;
+    margin:auto;
+    box-shadow:var(--shadow-md);
+}
+
+.quote i{
+    font-size:2rem;
+    color:var(--primary-light);
+    margin-bottom:15px;
+}
+
+.quote p{
+    color:var(--text-gray);
+    font-size:1.05rem;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+/* AUTHOR */
+.author{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.avatar img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.info h4{
+    margin-bottom:4px;
+}
+
+.info p{
+    color:var(--text-gray);
+    font-size:0.9rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .card.popular{
+        transform:none;
+    }
+}
